@@ -2,6 +2,7 @@
 
 Reading queue for papers on language modeling, difficult LLM evaluations, and agent evaluations.
 
+- [ ] [From Failures to Evolution](Rubric-Guided-Harness-Evolution.md): Behavioral rubrics guide harness improvements from execution evidence without updating model weights.
 - [ ] [ToolMaze](ToolMaze.md): Dependency-graph tasks with explicit or implicit, transient or permanent tool failures test recovery and replanning.
 - [ ] [BBEH](BBEH.md): Harder counterparts to BIG-Bench Hard tasks use rule precedence, reconstruction, dependencies, and distractors.
 - [ ] [GSM-Symbolic](GSM-Symbolic.md): Symbolic variants and plausible but irrelevant clauses probe robustness of mathematical reasoning.

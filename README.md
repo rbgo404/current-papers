@@ -21,4 +21,4 @@ Each entry includes the original source and paper-specific license information. 
 
 ## Reading queue
 
-[To be read](To%20be%20read/): 57 papers, reports, release articles, and retrospectives on language modeling, open models, and evaluation.
+[To be read](To%20be%20read/): 58 papers, reports, release articles, and retrospectives on language modeling, open models, and evaluation.
