@@ -20,33 +20,37 @@ Reading queue for papers on language modeling, difficult LLM evaluations, and ag
 - [ ] [Sequence to Sequence Learning with Neural Networks](Seq2Seq-2014.md): Planned read.
 - [ ] [Adam: A Method for Stochastic Optimization](Adam-2014.md): Planned read.
 - [ ] [Neural Machine Translation by Jointly Learning to Align and Translate](Bahdanau-Attention-2014.md): Planned read.
-- [ ] [Attention Is All You Need](Transformer-2017.md): Planned read.
 - [ ] [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer](MoE-2017.md): Planned read.
 - [ ] [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](GPipe-2018.md): Planned read.
 - [ ] [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](ZeRO-2019.md): Planned read.
 - [ ] [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](Megatron-LM-2019.md): Planned read.
 - [ ] [Deep Contextualized Word Representations](ELMo-2018.md): Planned read.
-- [ ] [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](BERT-2018.md): Planned read.
 - [ ] [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer](T5-2019.md): Planned read.
-- [ ] [Language Models are Unsupervised Multitask Learners](GPT-2-2019.md): Planned read.
 - [ ] [Scaling Laws for Neural Language Models](Scaling-Laws-2020.md): Planned read.
-- [ ] [Language Models are Few-Shot Learners](GPT-3-2020.md): Planned read.
 - [ ] [PaLM: Scaling Language Modeling with Pathways](PaLM-2022.md): Planned read.
 - [ ] [Training Compute-Optimal Large Language Models](Chinchilla-2022.md): Planned read.
 
-## AI engineering interview foundations
+## Foundations
 
-Attention and model architecture are also covered by the existing [Transformer](Transformer-2017.md), [BERT](BERT-2018.md), [GPT-2](GPT-2-2019.md), and [GPT-3](GPT-3-2020.md) entries above. PEFT is a broader family; the adapter paper is a representative early method. For diffusion, both the denoising and latent-diffusion papers are included.
+Foundational research on model architectures, efficient fine-tuning, generative modeling, and retrieval.
 
-- [ ] [undefined: LoRA: Low-Rank Adaptation of Large Language Models](LoRA-2021.md): Planned read.
-- [ ] [undefined: Parameter-Efficient Transfer Learning for NLP](PEFT-Adapters-2019.md): Planned read.
-- [ ] [undefined: An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](ViT-2020.md): Planned read.
-- [ ] [undefined: Auto-Encoding Variational Bayes](VAE-2013.md): Planned read.
-- [ ] [undefined: Generative Adversarial Networks](GAN-2014.md): Planned read.
-- [ ] [undefined: Denoising Diffusion Probabilistic Models](DDPM-2020.md): Planned read.
-- [ ] [undefined: High-Resolution Image Synthesis with Latent Diffusion Models](Latent-Diffusion-2021.md): Planned read.
-- [ ] [undefined: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](RAG-2020.md): Planned read.
-- [ ] [undefined: Improving Language Understanding by Generative Pre-Training](GPT-1-2018.md): Planned read.
+- [ ] [Attention Is All You Need](Transformer-2017.md): Planned read.
+- [ ] [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](BERT-2018.md): Planned read.
+- [ ] [GPT-1: Improving Language Understanding by Generative Pre-Training](GPT-1-2018.md): Planned read.
+- [ ] [Language Models are Unsupervised Multitask Learners](GPT-2-2019.md): Planned read.
+- [ ] [Language Models are Few-Shot Learners](GPT-3-2020.md): Planned read.
+- [ ] [PEFT: Parameter-Efficient Transfer Learning for NLP](PEFT-Adapters-2019.md): Planned read.
+- [ ] [LoRA: Low-Rank Adaptation of Large Language Models](LoRA-2021.md): Planned read.
+- [ ] [ViT: An Image is Worth 16x16 Words](ViT-2020.md): Planned read.
+- [ ] [VAE: Auto-Encoding Variational Bayes](VAE-2013.md): Planned read.
+- [ ] [GAN: Generative Adversarial Networks](GAN-2014.md): Planned read.
+- [ ] [Denoising Diffusion Probabilistic Models](DDPM-2020.md): Planned read.
+- [ ] [High-Resolution Image Synthesis with Latent Diffusion Models](Latent-Diffusion-2021.md): Planned read.
+- [ ] [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](RAG-2020.md): Planned read.
+
+### Course references
+
+- [ ] [Stanford CME 295 — Transformers & Large Language Models (2026)](Stanford-CME295-2026.md): Syllabus, slides, videos and exams; separate from the paper count.
 
 ## Open models and related sources
 
