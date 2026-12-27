@@ -2,6 +2,7 @@
 
 Reading queue for papers on language modeling, difficult LLM evaluations, and agent evaluations.
 
+- [ ] [Skill2Env](Skill2Env.md): Converts public agent skills into executable RL environments with outcome checks and behavioral rubrics.
 - [ ] [From Failures to Evolution](Rubric-Guided-Harness-Evolution.md): Behavioral rubrics guide harness improvements from execution evidence without updating model weights.
 - [ ] [ToolMaze](ToolMaze.md): Dependency-graph tasks with explicit or implicit, transient or permanent tool failures test recovery and replanning.
 - [ ] [BBEH](BBEH.md): Harder counterparts to BIG-Bench Hard tasks use rule precedence, reconstruction, dependencies, and distractors.
